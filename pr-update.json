@@ -1,28 +1,21 @@
 {
-  "releaseDate": "2026-12-03",
+  "releaseDate": "2026-12-15",
   "notes": [
-    "What's New in 0.1.4: Production Runner 0.1.4 lets you mark the days people and places are not available, and the Scheduler warns you when a shoot day clashes with one. It also fixes more than 70 problems, including eight that could lose work. The app is now called Production Runner Beta, with a BETA band on its icon. Home, Script (with Cast ID), Shots, the Scheduler, Contacts, Locations and Tasks work as before.",
-    "Not available days: In Contacts, the Availability view shows everyone's Not available days on a calendar that opens on your shoot month. Set Availability marks the days a person can't work, and a location's Info lists the dates it can't be used. Cast Days, its print and its CSV show each cast member's Not available days.",
-    "The Scheduler checks availability: When a shoot day lands on someone's Not available day, the Scheduler's problem list names the person and offers Availability\u2026 to fix it. Move to Day and Add Scene say who is not available, Suggest Days keeps scenes off those days, and the call sheet says \"not available\".",
-    "Fixes that protect your work: Duplicate Production keeps every scene's location. Typing in the script's Find box no longer types into the script. Omit Current Scene can be restored. PDF import keeps a cold open before the first scene. Hand-placed page breaks survive FDX. Renaming a cast member no longer doubles them. Wrap reports stay with their own daily report. Restore from a backup works on the damaged-database screen.",
-    "Scheduler, call sheets and Home: Call sheets and daily reports follow their day when it is moved, re-dated or deleted. The call time and lunch strips understand \"1pm\" and \"7am\". Cascade Times no longer overwrites times you typed. Home shows a day's call time before a call sheet exists, and \"Day N of M\" counts shoot days only. The Sample Production's night shoot now calls at 5:00 PM.",
-    "Script, Contacts, Locations and Tasks: Breakdown highlights follow their words after an edit. Fountain, Final Draft and PDF imports read more scripts correctly. Exports work when the title has a colon or question mark. Shift-Cmd-D opens Production Dates. The Tasks CSV comes back through Import Tasks with its details intact, the Locations CSV fills in Script Location and uses the delimiter you choose, and Change History records undo, redo and availability changes in plain words."
+    "What's New in 0.1.5: Production Runner 0.1.5 is the public launch build. Home is new: it opens on your next shoot day, with the crew call, the scenes, who is called and the next three things to do. A new Welcome greets you the first time. This release also tightens the Export Center, the Shot List and the Tasks Change History, and fixes problems found in the final audit of 0.1.4.",
+    "Exports and reports: The Export Center names each file it saves, leaves out parts it cannot read, and closes with Escape. Reports say how many cut scenes they leave out, and a long synopsis is shortened with an ellipsis.",
+    "Shot List, Tasks and privacy: Shot List settings such as slate style and lenses now travel with the library, and a .run export includes the shots of a scene that has no project. Tasks' Change History records edits made outside Tasks. The Privacy Policy link opens the in-app policy before you agree."
   ],
-  "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.4",
-  "serial": 1796686380,
-  "expires": "2027-03-07T23:33:00Z",
-  "version": "0.1.4",
+  "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5",
+  "serial": 1797574862,
+  "expires": "2027-03-18T06:21:02Z",
   "macos": {
-    "version": "0.1.4",
-    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.4/Production-Runner-0.1.4.dmg",
+    "version": "0.1.5",
+    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5/Production-Runner-0.1.5.dmg",
     "notes": [
       "To install: Open Download Page downloads the update in your browser. Open the downloaded file and drag Production Runner Beta onto Applications, then drag the old Production Runner from Applications to the Trash. Your productions are kept. From this version on, updates install inside the app.",
-      "What's New in 0.1.4: Production Runner 0.1.4 lets you mark the days people and places are not available, and the Scheduler warns you when a shoot day clashes with one. It also fixes more than 70 problems, including eight that could lose work. The app is now called Production Runner Beta, with a BETA band on its icon. Home, Script (with Cast ID), Shots, the Scheduler, Contacts, Locations and Tasks work as before.",
-      "Not available days: In Contacts, the Availability view shows everyone's Not available days on a calendar that opens on your shoot month. Set Availability marks the days a person can't work, and a location's Info lists the dates it can't be used. Cast Days, its print and its CSV show each cast member's Not available days.",
-      "The Scheduler checks availability: When a shoot day lands on someone's Not available day, the Scheduler's problem list names the person and offers Availability\u2026 to fix it. Move to Day and Add Scene say who is not available, Suggest Days keeps scenes off those days, and the call sheet says \"not available\".",
-      "Fixes that protect your work: Duplicate Production keeps every scene's location. Typing in the script's Find box no longer types into the script. Omit Current Scene can be restored. PDF import keeps a cold open before the first scene. Hand-placed page breaks survive FDX. Renaming a cast member no longer doubles them. Wrap reports stay with their own daily report. Restore from a backup works on the damaged-database screen.",
-      "Scheduler, call sheets and Home: Call sheets and daily reports follow their day when it is moved, re-dated or deleted. The call time and lunch strips understand \"1pm\" and \"7am\". Cascade Times no longer overwrites times you typed. Home shows a day's call time before a call sheet exists, and \"Day N of M\" counts shoot days only. The Sample Production's night shoot now calls at 5:00 PM.",
-      "Script, Contacts, Locations and Tasks: Breakdown highlights follow their words after an edit. Fountain, Final Draft and PDF imports read more scripts correctly. Exports work when the title has a colon or question mark. Shift-Cmd-D opens Production Dates. The Tasks CSV comes back through Import Tasks with its details intact, the Locations CSV fills in Script Location and uses the delimiter you choose, and Change History records undo, redo and availability changes in plain words."
+      "What's New in 0.1.5: Production Runner 0.1.5 is the public launch build. Home is new: it opens on your next shoot day, with the crew call, the scenes, who is called and the next three things to do. A new Welcome greets you the first time. This release also tightens the Export Center, the Shot List and the Tasks Change History, and fixes problems found in the final audit of 0.1.4.",
+      "Exports and reports: The Export Center names each file it saves, leaves out parts it cannot read, and closes with Escape. Reports say how many cut scenes they leave out, and a long synopsis is shortened with an ellipsis.",
+      "Shot List, Tasks and privacy: Shot List settings such as slate style and lenses now travel with the library, and a .run export includes the shots of a scene that has no project. Tasks' Change History records edits made outside Tasks. The Privacy Policy link opens the in-app policy before you agree."
     ]
   },
   "windows": {
