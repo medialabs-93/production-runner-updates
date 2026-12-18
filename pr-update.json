@@ -6,8 +6,9 @@
     "Shot List, Tasks and privacy: Shot List settings such as slate style and lenses now travel with the library, and a .run export includes the shots of a scene that has no project. Tasks' Change History records edits made outside Tasks. The Privacy Policy link opens the in-app policy before you agree."
   ],
   "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5",
-  "serial": 1797574862,
-  "expires": "2027-03-18T06:21:02Z",
+  "serial": 1797626851,
+  "expires": "2027-03-18T20:47:31Z",
+  "version": "0.1.5",
   "macos": {
     "version": "0.1.5",
     "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5/Production-Runner-0.1.5.dmg",
@@ -19,8 +20,8 @@
     ]
   },
   "windows": {
-    "version": "0.1.4",
-    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.4/Production-Runner-Setup-0.1.4.exe",
-    "sha256": "1d7f6ed9d0aab19ecb523f43771dea949c3a6a76534c3ac2495c60e63b2b7a33"
+    "version": "0.1.5",
+    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5/Production-Runner-Setup-0.1.5.exe",
+    "sha256": "b4da627f2f664fe0f5d7b6414fdb0db117e799b2456806173a8bc4ae05048894"
   }
 }
