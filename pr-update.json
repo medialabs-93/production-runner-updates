@@ -2,19 +2,21 @@
   "releaseDate": "2026-12-15",
   "notes": [
     "What's New in 0.1.5: Production Runner 0.1.5 is the public launch build. Home is new: it opens on your next shoot day, with the crew call, the scenes, who is called and the next three things to do. A new Welcome greets you the first time. This release also tightens the Export Center, the Shot List and the Tasks Change History, and fixes problems found in the final audit of 0.1.4.",
+    "0.1.5.2: buttons work again after the Terms: Right after you agreed to the Terms of Use, some buttons could do nothing until you quit and reopened Production Runner. This update fixes it.",
     "0.1.5.1: a crash fix for the Mac: On some Macs Production Runner could close unexpectedly, most often while quitting, and say so the next time it opened. Your work was saved each time. This update fixes the cause.",
     "Exports and reports: The Export Center names each file it saves, leaves out parts it cannot read, and closes with Escape. Reports say how many cut scenes they leave out, and a long synopsis is shortened with an ellipsis.",
     "Shot List, Tasks and privacy: Shot List settings such as slate style and lenses now travel with the library, and a .run export includes the shots of a scene that has no project. Tasks' Change History records edits made outside Tasks. The Privacy Policy link opens the in-app policy before you agree."
   ],
-  "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5.1",
-  "serial": 1797706857,
-  "expires": "2027-03-19T19:00:57Z",
+  "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5.2",
+  "serial": 1797878789,
+  "expires": "2027-03-21T18:46:29Z",
   "macos": {
     "version": "0.1.5",
-    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5.1/Production-Runner-0.1.5.1.dmg",
+    "downloadUrl": "https://github.com/medialabs-93/production-runner-updates/releases/download/v0.1.5.2/Production-Runner-0.1.5.2.dmg",
     "notes": [
       "To install: Open Download Page downloads the update in your browser. Open the downloaded file and drag Production Runner Beta onto Applications, then drag the old Production Runner from Applications to the Trash. Your productions are kept. From this version on, updates install inside the app.",
       "What's New in 0.1.5: Production Runner 0.1.5 is the public launch build. Home is new: it opens on your next shoot day, with the crew call, the scenes, who is called and the next three things to do. A new Welcome greets you the first time. This release also tightens the Export Center, the Shot List and the Tasks Change History, and fixes problems found in the final audit of 0.1.4.",
+      "0.1.5.2: buttons work again after the Terms: Right after you agreed to the Terms of Use, some buttons could do nothing until you quit and reopened Production Runner. This update fixes it.",
       "0.1.5.1: a crash fix for the Mac: On some Macs Production Runner could close unexpectedly, most often while quitting, and say so the next time it opened. Your work was saved each time. This update fixes the cause.",
       "Exports and reports: The Export Center names each file it saves, leaves out parts it cannot read, and closes with Escape. Reports say how many cut scenes they leave out, and a long synopsis is shortened with an ellipsis.",
       "Shot List, Tasks and privacy: Shot List settings such as slate style and lenses now travel with the library, and a .run export includes the shots of a scene that has no project. Tasks' Change History records edits made outside Tasks. The Privacy Policy link opens the in-app policy before you agree."
